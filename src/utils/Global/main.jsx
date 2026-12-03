@@ -1,4 +1,5 @@
-export const API_URI = 'https://colonizer.rahul-gautam.com';
+// export const API_URI = 'https://colonizer.rahul-gautam.com';
+export const API_URI = "https://jain-diwakar-backend.vercel.app";
 // export const API_URI = "http://localhost:8080";
 
 export const updatedData = (data, page, pageSize) => {
